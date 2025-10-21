@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Adivina el Número Mágico</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body class="bg-light">
+
+  <div class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-12 col-sm-8 col-md-6 col-lg-4 text-center">
+
+        <h1 class="mb-4">🎯 Adivina el Número Mágico</h1>
+
+        <button id="startBtn" class="btn btn-primary w-100 mb-4">Comenzar el juego</button>
+
+        <div id="gameArea" class="d-none">
+          <div class="mb-3">
+            <input type="number" id="userInput" class="form-control form-control-lg" placeholder="Ingresa un número" />
+          </div>
+
+          <button id="checkBtn" class="btn btn-success btn-lg w-100 mb-3">Enviar</button>
+          <button id="endBtn" class="btn btn-danger btn-lg w-100">Finalizar</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/numeroMagico.js"></script>
+</body>
+</html>
